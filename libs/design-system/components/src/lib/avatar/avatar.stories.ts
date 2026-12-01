@@ -70,12 +70,12 @@ const PHOTO =
 /** With a photo in each size and a track ring (ADR-0031). */
 export const Photo: Story = {
   render: () => ({
-    props: { photo: PHOTO },
+    props: { photoSrc: PHOTO },
     template: `
-      <gdg-avatar initials="OT" size="s" [src]="photo" />
-      <gdg-avatar initials="OT" size="m" accent="blue" [src]="photo" />
-      <gdg-avatar initials="OT" size="l" accent="red" [src]="photo" />
-      <gdg-avatar initials="OT" size="xl" accent="green" [src]="photo" />
+      <gdg-avatar initials="OT" size="s" [src]="photoSrc" />
+      <gdg-avatar initials="OT" size="m" accent="blue" [src]="photoSrc" />
+      <gdg-avatar initials="OT" size="l" accent="red" [src]="photoSrc" />
+      <gdg-avatar initials="OT" size="xl" accent="green" [src]="photoSrc" />
     `,
   }),
 };
@@ -83,12 +83,12 @@ export const Photo: Story = {
 /** The square shape keeps the whole photo, not cropped round (ADR-0034). */
 export const Square: Story = {
   render: () => ({
-    props: { photo: PHOTO },
+    props: { photoSrc: PHOTO },
     template: `
-      <gdg-avatar initials="OT" size="s" shape="square" [src]="photo" />
-      <gdg-avatar initials="OT" size="m" shape="square" accent="blue" [src]="photo" />
-      <gdg-avatar initials="OT" size="l" shape="square" accent="red" [src]="photo" />
-      <gdg-avatar initials="OT" size="xl" shape="square" accent="green" [src]="photo" />
+      <gdg-avatar initials="OT" size="s" shape="square" [src]="photoSrc" />
+      <gdg-avatar initials="OT" size="m" shape="square" accent="blue" [src]="photoSrc" />
+      <gdg-avatar initials="OT" size="l" shape="square" accent="red" [src]="photoSrc" />
+      <gdg-avatar initials="OT" size="xl" shape="square" accent="green" [src]="photoSrc" />
     `,
   }),
 };

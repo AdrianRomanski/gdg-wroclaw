@@ -17,7 +17,13 @@ export default defineConfig({
   reporter: process.env['CI'] ? 'github' : 'list',
   use: { channel: 'chrome', trace: 'retain-on-failure' },
   projects: [
-    { name: 'dev', use: { baseURL: `http://localhost:${DEV_PORT}` } },
+    {
+      name: 'dev',
+      use: { baseURL: `http://localhost:${DEV_PORT}` },
+      // The dev server compiles on demand, so a docs page with several stories
+      // can take longer than the default 5s to render under parallel CI load.
+      expect: { timeout: 15_000 },
+    },
     { name: 'static', use: { baseURL: `http://localhost:${STATIC_PORT}` } },
   ],
   webServer: [
