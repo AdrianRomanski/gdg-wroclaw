@@ -80,11 +80,21 @@
       },
       "on-brand": {
         "$value": "{color.neutral-darkest}",
-        "$description": "Text and icons on brand fills (Primary buttons): at least 4.5:1 (WCAG AA) on every brand primary and secondary fill. Deviates from Figma's Content/Content (ADR-0012)."
+        "$description": "Text and icons on brand fills (Primary buttons): at least 4.5:1 (WCAG AA) on every brand primary and secondary fill (ADR-0012).",
+        "$extensions": {
+          "gdg.figma": {
+            "name": "color/content/on-brand"
+          }
+        }
       },
       "error": {
         "$value": "{color.halftone-red}",
-        "$description": "Validation messages. Not in Figma; halftone red keeps at least 4.5:1 (WCAG AA) on the default background."
+        "$description": "Validation messages. Halftone red keeps at least 4.5:1 (WCAG AA) on the default background.",
+        "$extensions": {
+          "gdg.figma": {
+            "name": "color/content/error"
+          }
+        }
       },
       "muted": {
         "$value": "{color.gray-300}",
@@ -125,7 +135,12 @@
       },
       "error": {
         "$value": "{color.halftone-red}",
-        "$description": "Stroke of invalid form controls. Not in Figma."
+        "$description": "Stroke of invalid form controls.",
+        "$extensions": {
+          "gdg.figma": {
+            "name": "color/border/error"
+          }
+        }
       },
       "subtle": {
         "$value": "{color.gray-600}",

@@ -161,10 +161,8 @@
       "$description": "Pure black. Text on brand fills, where Black 02 is not dark enough for WCAG AA.",
       "$extensions": {
         "gdg.figma": {
-          "variable": "VariableID:49250288114ea827b6bf93522123086755028162/6495:536",
-          "name": "Color/Neutral Darkest",
-          "group": "Grayscale",
-          "library": true
+          "name": "color/neutral-darkest",
+          "group": "Grayscale"
         }
       }
     },

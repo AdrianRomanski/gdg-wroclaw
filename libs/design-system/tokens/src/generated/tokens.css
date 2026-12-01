@@ -35,7 +35,7 @@
   --gdg-layout-padding-section-large: 7rem; /** Vertical padding of a large page section. */
   --gdg-layout-padding-section-medium: 5rem; /** Vertical padding of a medium page section, e.g. the Footer (ADR-0020). */
   --gdg-layout-container-large: 80rem; /** Maximum width of a section container. */
-  --gdg-layout-max-width-xlarge: 59.375rem; /** Maximum width of the event list. Not yet a Figma variable (ADR-0021). */
+  --gdg-layout-max-width-xlarge: 59.375rem; /** Maximum width of the event list (ADR-0021). */
   --gdg-layout-max-width-large: 48rem; /** Maximum width of a section title block. */
   --gdg-layout-max-width-medium: 35rem; /** Maximum width of a form. */
   --gdg-radius-4: 0.25rem;
@@ -66,7 +66,7 @@
   --gdg-spacing-40: 2.5rem;
   --gdg-spacing-48: 3rem; /** Gap between a section title and its content (Figma Contact / 3 / container). */
   --gdg-spacing-64: 4rem;
-  --gdg-spacing-80: 5rem; /** Gap between a page banner and its content, and between page sections (Figma Event Header / 1 /). Not yet a Figma variable. */
+  --gdg-spacing-80: 5rem; /** Gap between a page banner and its content, and between page sections (Figma Event Header / 1 /). */
   --gdg-font-family-sans: 'Google Sans Variable', 'Google Sans', system-ui, sans-serif; /** Google Sans (self-hosted variable font). */
   --gdg-font-family-mono: 'Google Sans Code Variable', 'Google Sans Mono', ui-monospace, monospace; /** Google Sans Code, the public counterpart of Figma's Google Sans Mono. */
   --gdg-font-weight-regular: 400;
@@ -101,13 +101,13 @@
   --gdg-color-background-card: var(--gdg-color-gray-800); /** Session, speaker and panel cards (DevFest components, Figma color/background/card). Default content: 11.6:1; muted content: 6.9:1; brand blue secondary: 7.1:1 (brand blue primary only 3.7:1). */
   --gdg-color-content-default: var(--gdg-color-off-white); /** Default text and icon color on dark surfaces. */
   --gdg-color-content-disabled: var(--gdg-color-off-white-alpha-40); /** Text and icons of disabled controls. */
-  --gdg-color-content-on-brand: var(--gdg-color-neutral-darkest); /** Text and icons on brand fills (Primary buttons): at least 4.5:1 (WCAG AA) on every brand primary and secondary fill. Deviates from Figma's Content/Content (ADR-0012). */
-  --gdg-color-content-error: var(--gdg-color-halftone-red); /** Validation messages. Not in Figma; halftone red keeps at least 4.5:1 (WCAG AA) on the default background. */
+  --gdg-color-content-on-brand: var(--gdg-color-neutral-darkest); /** Text and icons on brand fills (Primary buttons): at least 4.5:1 (WCAG AA) on every brand primary and secondary fill (ADR-0012). */
+  --gdg-color-content-error: var(--gdg-color-halftone-red); /** Validation messages. Halftone red keeps at least 4.5:1 (WCAG AA) on the default background. */
   --gdg-color-content-muted: var(--gdg-color-gray-300); /** Secondary text: descriptions, details, notes (Event detail page). 8.7:1 on the default background (WCAG AA). */
   --gdg-color-border-default: var(--gdg-color-off-white); /** Dividers between list rows (1px). */
   --gdg-color-border-disabled: var(--gdg-color-off-white-alpha-40); /** Border of disabled controls. */
   --gdg-color-border-input: var(--gdg-color-blue-500); /** Stroke of text inputs, text areas and checkboxes. */
-  --gdg-color-border-error: var(--gdg-color-halftone-red); /** Stroke of invalid form controls. Not in Figma. */
+  --gdg-color-border-error: var(--gdg-color-halftone-red); /** Stroke of invalid form controls. */
   --gdg-color-border-subtle: var(--gdg-color-gray-600); /** Low-emphasis dividers between rows and sections (Event detail page). Decorative, not a control boundary. */
   --gdg-color-brand-blue-primary: var(--gdg-color-blue-500); /** Blue brand color, resting state. */
   --gdg-color-brand-blue-secondary: var(--gdg-color-halftone-blue); /** Blue brand color, hover state. */
