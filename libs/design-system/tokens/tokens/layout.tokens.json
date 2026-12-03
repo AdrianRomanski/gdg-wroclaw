@@ -48,7 +48,12 @@
     },
     "max-width-xlarge": {
       "$value": "950px",
-      "$description": "Maximum width of the event list. Not yet a Figma variable (ADR-0021)."
+      "$description": "Maximum width of the event list (ADR-0021).",
+      "$extensions": {
+        "gdg.figma": {
+          "name": "Max Width/max-width-xlarge"
+        }
+      }
     },
     "max-width-large": {
       "$value": "768px",

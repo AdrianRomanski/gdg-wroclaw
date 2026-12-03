@@ -150,7 +150,12 @@
     },
     "80": {
       "$value": "80px",
-      "$description": "Gap between a page banner and its content, and between page sections (Figma Event Header / 1 /). Not yet a Figma variable."
+      "$description": "Gap between a page banner and its content, and between page sections (Figma Event Header / 1 /).",
+      "$extensions": {
+        "gdg.figma": {
+          "name": "spacing-80"
+        }
+      }
     }
   }
 }

@@ -222,10 +222,8 @@ export const tokens = {
     "parts": null,
     "description": "Pure black. Text on brand fills, where Black 02 is not dark enough for WCAG AA.",
     "figma": {
-      "variable": "VariableID:49250288114ea827b6bf93522123086755028162/6495:536",
-      "name": "Color/Neutral Darkest",
-      "group": "Grayscale",
-      "library": true
+      "name": "color/neutral-darkest",
+      "group": "Grayscale"
     }
   },
   "color.off-white-alpha-40": {
@@ -517,8 +515,10 @@ export const tokens = {
     "value": "#000000",
     "aliasOf": "color.neutral-darkest",
     "parts": null,
-    "description": "Text and icons on brand fills (Primary buttons): at least 4.5:1 (WCAG AA) on every brand primary and secondary fill. Deviates from Figma's Content/Content (ADR-0012).",
-    "figma": null
+    "description": "Text and icons on brand fills (Primary buttons): at least 4.5:1 (WCAG AA) on every brand primary and secondary fill (ADR-0012).",
+    "figma": {
+      "name": "color/content/on-brand"
+    }
   },
   "color.content.error": {
     "id": "color.content.error",
@@ -527,8 +527,10 @@ export const tokens = {
     "value": "#ff7daf",
     "aliasOf": "color.halftone-red",
     "parts": null,
-    "description": "Validation messages. Not in Figma; halftone red keeps at least 4.5:1 (WCAG AA) on the default background.",
-    "figma": null
+    "description": "Validation messages. Halftone red keeps at least 4.5:1 (WCAG AA) on the default background.",
+    "figma": {
+      "name": "color/content/error"
+    }
   },
   "color.content.muted": {
     "id": "color.content.muted",
@@ -586,8 +588,10 @@ export const tokens = {
     "value": "#ff7daf",
     "aliasOf": "color.halftone-red",
     "parts": null,
-    "description": "Stroke of invalid form controls. Not in Figma.",
-    "figma": null
+    "description": "Stroke of invalid form controls.",
+    "figma": {
+      "name": "color/border/error"
+    }
   },
   "color.border.subtle": {
     "id": "color.border.subtle",
@@ -776,8 +780,10 @@ export const tokens = {
     "value": "59.375rem",
     "aliasOf": null,
     "parts": null,
-    "description": "Maximum width of the event list. Not yet a Figma variable (ADR-0021).",
-    "figma": null
+    "description": "Maximum width of the event list (ADR-0021).",
+    "figma": {
+      "name": "Max Width/max-width-xlarge"
+    }
   },
   "layout.max-width-large": {
     "id": "layout.max-width-large",
@@ -1178,8 +1184,10 @@ export const tokens = {
     "value": "5rem",
     "aliasOf": null,
     "parts": null,
-    "description": "Gap between a page banner and its content, and between page sections (Figma Event Header / 1 /). Not yet a Figma variable.",
-    "figma": null
+    "description": "Gap between a page banner and its content, and between page sections (Figma Event Header / 1 /).",
+    "figma": {
+      "name": "spacing-80"
+    }
   },
   "font.family.sans": {
     "id": "font.family.sans",
